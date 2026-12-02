@@ -501,3 +501,15 @@ bool UPolarisBlueprintLibrary::ActivatePhotoCamera() {
 }
 
 
+
+float UPolarisBlueprintLibrary::GetCharaLightIntensityScale() {
+    return 1.00f;
+}
+
+void UPolarisBlueprintLibrary::ApplyEffectBrightness() {
+}
+
+int32 UPolarisBlueprintLibrary::GetCancelCheck(int32 player_id) {
+    return 0;
+}
+

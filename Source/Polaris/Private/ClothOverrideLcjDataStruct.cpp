@@ -2,6 +2,6 @@
 
 FClothOverrideLcjDataStruct::FClothOverrideLcjDataStruct() {
     this->FighterId = 0;
-    this->ReleaseVersion = 0;
+    this->ReleaseVersion = 100;
 }
 
