@@ -38,19 +38,19 @@ void APolarisStageWallActor::CheckForErrors()
     {
         if (HasFlag(EPolarisWallAttribute::Balcony))
         {
-            Warn(LOCTEXT("BalconyNotBreakable", ""Balcony" is set but "Breakable" isn't, check WallAttribute property. The wall never takes damage, so it never breaks as a balcony."));
+            Warn(LOCTEXT("BalconyNotBreakable", "\"Balcony\" is set but \"Breakable\" isn't, check WallAttribute property. The wall never takes damage, so it never breaks as a balcony."));
         }
         if (HasFlag(EPolarisWallAttribute::WallBound))
         {
-            Warn(LOCTEXT("BoundNotBreakable", ""WallBound" is set but "Breakable" isn't, check WalAttributes property. The wall never takes damage, so it never breaks as a wall bound."));
+            Warn(LOCTEXT("BoundNotBreakable", "\"WallBound\" is set but \"Breakable\" isn't, check WallAttribute property. The wall never takes damage, so it never breaks as a wall bound."));
         }
         if (HasFlag(EPolarisWallAttribute::WallBlast))
         {
-            Warn(LOCTEXT("BlastNotBreakable", ""WallBlast" is set but "Breakable" isn't, check WallAttribute property. The wall never takes damage, so it never breaks as a wall blast."));
+            Warn(LOCTEXT("BlastNotBreakable", "\"WallBlast\" is set but \"Breakable\" isn't, check WallAttribute property. The wall never takes damage, so it never breaks as a wall blast."));
         }
         if (IsDurable)
         {
-            Warn(LOCTEXT("DurableNotBreakable", ""Is Durable" is set but "Breakable" isn't, check WallAttribute property. The wall never takes damage, so Is Durable does nothing."));
+            Warn(LOCTEXT("DurableNotBreakable", "\"Is Durable\" is set but \"Breakable\" isn't, check WallAttribute property. The wall never takes damage, so Is Durable does nothing."));
         }
     }
 
@@ -58,11 +58,11 @@ void APolarisStageWallActor::CheckForErrors()
     {
         if (HasFlag(EPolarisWallAttribute::WallBound))
         {
-            Warn(LOCTEXT("BoundNotSolid", ""WallBound" is set without "StaysSolidAfterBreak", check WallAttribute property. The wall loses its collision after the first break, so later bounds go through it. Every stock wall-bound wall has both."));
+            Warn(LOCTEXT("BoundNotSolid", "\"WallBound\" is set without \"StaysSolidAfterBreak\", check WallAttribute property. The wall loses its collision after the first break, so later bounds go through it. Every stock wall-bound wall has both."));
         }
         if (HasFlag(EPolarisWallAttribute::WallBlast))
         {
-            Warn(LOCTEXT("BlastNotSolid", ""WallBlast" is set without "StaysSolidAfterBreak", check WallAttribute property. The wall loses its collision after the first break, so later blasts go through it. Every stock wall-blast wall has both."));
+            Warn(LOCTEXT("BlastNotSolid", "\"WallBlast\" is set without \"StaysSolidAfterBreak\", check WallAttribute property. The wall loses its collision after the first break, so later blasts go through it. Every stock wall-blast wall has both."));
         }
     }
 }
