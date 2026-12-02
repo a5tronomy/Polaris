@@ -9,6 +9,7 @@ APolarisItemBaseActor::APolarisItemBaseActor(const FObjectInitializer& ObjectIni
     this->IsSyncMotionFrame = false;
     this->IsAutoReset = true;
     this->IsDrop = false;
+    this->IsMeshVisibleManage = false;
     this->ItemPrefab = NULL;
 }
 

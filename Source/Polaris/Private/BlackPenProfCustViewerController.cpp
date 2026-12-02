@@ -2,6 +2,8 @@
 
 ABlackPenProfCustViewerController::ABlackPenProfCustViewerController(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {
     this->BGTexture = NULL;
+    this->CharaLightLevel = NULL;
+    this->AvatarLightLevel = NULL;
 }
 
 void ABlackPenProfCustViewerController::StartLoadCharacter(int32 FighterId, FTransform position) {

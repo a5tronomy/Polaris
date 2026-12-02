@@ -22,7 +22,10 @@ public:
     
     UPROPERTY(BlueprintReadOnly, EditAnywhere)
     FString BodyMotionFilename;
-    
+
+    UPROPERTY(BlueprintReadOnly, EditAnywhere)
+    FString PetBodyMotionFilename;
+
     UPROPERTY(BlueprintReadOnly, EditAnywhere)
     int32 BodyFrame;
     

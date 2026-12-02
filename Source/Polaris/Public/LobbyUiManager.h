@@ -3,6 +3,8 @@
 #include "GameFramework/Actor.h"
 #include "LobbyUiManager.generated.h"
 
+class UUserWidget;
+
 UCLASS()
 class POLARIS_API ALobbyUiManager : public AActor {
     GENERATED_BODY()
@@ -23,7 +25,15 @@ public:
     
     UPROPERTY(BlueprintAssignable)
     FOnEvent _OnTalkFinish;
-    
+
+    UPROPERTY(BlueprintReadOnly, Instanced)
+    TArray<UUserWidget*> m_hud_widgets;
+
+private:
+    UPROPERTY(Export)
+    TWeakObjectPtr<UUserWidget> m_mini_map_widget;
+
+public:
     ALobbyUiManager(const FObjectInitializer& ObjectInitializer);
 
     UFUNCTION(BlueprintCallable)

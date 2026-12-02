@@ -199,6 +199,12 @@ public:
     
     UFUNCTION(BlueprintCallable)
     static float ApplyForceNiagaraSpawnScale(UNiagaraComponent* Instance, int32 quality_level);
-    
+
+    UFUNCTION(BlueprintPure)
+    static int32 GetDebugOption_DissableWallBarrier();
+
+    UFUNCTION(BlueprintCallable)
+    static void GetMemoryInfo(float& physical_use, float& total_physical, float& virtual_use, float& total_virtual);
+
 };
 

@@ -6,6 +6,7 @@ UPolarisMenuEventSubsystem::UPolarisMenuEventSubsystem() {
     this->bUseLatestSequenceNo = false;
     this->LatestSequenceNo = -1;
     this->LatestFocusOut = false;
+    this->LatestTitleNo = 0;
 }
 
 void UPolarisMenuEventSubsystem::GetAnalogAxisRight(float& X, float& Y) const {

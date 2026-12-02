@@ -32,7 +32,7 @@ public:
     int32 _selectedLobbyPlatform;
     
     UPROPERTY(BlueprintReadOnly)
-    TMap<FString, FLobbyLoungeData> _lounges2;
+    TMap<FString, FLobbyLoungeData> _allSearchedLounges;
     
     UPROPERTY(BlueprintReadOnly)
     TMap<FString, FLobbyLoungeData> _crossAreaLounges;
@@ -41,7 +41,7 @@ public:
     TMap<FString, FLobbyLoungeData> _platformAreaLounges;
     
     UPROPERTY(BlueprintReadOnly)
-    ULoungeList* _eLoungeList;
+    ULoungeList* _searchEventLobbiesResults;
     
     UPROPERTY(BlueprintReadOnly)
     FString _bestLoungeId;

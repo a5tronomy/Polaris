@@ -30,6 +30,8 @@ class ULobbyStamp;
 class ULobbyTemplateMessage;
 class ULobbyTreasureEvent;
 class ULobbyWatch;
+class UMatchmakingReturnAction;
+class UMatchmakingState;
 class UObject;
 class UPolarisParentalControl;
 
@@ -208,14 +210,11 @@ public:
     int32 LastEnteredPasscode;
     
     UPROPERTY(BlueprintReadOnly)
-    bool _isMatchmakingStarted;
-    
-    UPROPERTY(BlueprintReadOnly)
-    bool _isMatchmakingPaused;
-    
-    UPROPERTY(BlueprintReadOnly)
-    bool _canAutoResumeMatchmaking;
-    
+    UMatchmakingState* _matchmakingState;
+
+    UPROPERTY(BlueprintReadWrite)
+    UMatchmakingReturnAction* _matchmakingReturnAction;
+
     UPROPERTY(BlueprintReadWrite)
     bool isReturnBuddyMenu;
     

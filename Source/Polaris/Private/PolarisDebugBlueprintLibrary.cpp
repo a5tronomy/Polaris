@@ -201,3 +201,11 @@ float UPolarisDebugBlueprintLibrary::ApplyForceNiagaraSpawnScale(UNiagaraCompone
 }
 
 
+
+int32 UPolarisDebugBlueprintLibrary::GetDebugOption_DissableWallBarrier() {
+    return 0;
+}
+
+void UPolarisDebugBlueprintLibrary::GetMemoryInfo(float& physical_use, float& total_physical, float& virtual_use, float& total_virtual) {
+}
+

@@ -43,7 +43,10 @@ public:
     
     UPROPERTY(BlueprintReadWrite, EditAnywhere)
     bool IsDrop;
-    
+
+    UPROPERTY(BlueprintReadWrite, EditAnywhere)
+    bool IsMeshVisibleManage;
+
     UPROPERTY(BlueprintReadOnly, EditAnywhere, Instanced)
     TArray<UGFurComponent*> MeshGFurComponentArray;
     

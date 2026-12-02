@@ -4,8 +4,6 @@
 ALobbyPlayer::ALobbyPlayer(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {
     this->_isOnlyLobby = false;
     this->_watchTargetCosmosId = 0;
-    this->_isReserveAnywhereMatching = false;
-    this->_isFirstJudgeBattle = false;
     this->_isSeatingMatchReserve = false;
     this->_isEnableUpdate = true;
     this->_isReturnFromTreasure = false;

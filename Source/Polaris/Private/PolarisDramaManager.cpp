@@ -17,3 +17,7 @@ APolarisDramaActor* APolarisDramaManager::GetCurrentDramaActor() {
 }
 
 
+
+void APolarisDramaManager::SetNearClippingPlane(float val) {
+}
+

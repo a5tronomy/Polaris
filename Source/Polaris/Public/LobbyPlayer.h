@@ -24,12 +24,6 @@ protected:
     UPROPERTY(BlueprintReadWrite)
     int64 _watchTargetCosmosId;
     
-    UPROPERTY(BlueprintReadWrite)
-    bool _isReserveAnywhereMatching;
-    
-    UPROPERTY(BlueprintReadOnly)
-    bool _isFirstJudgeBattle;
-    
     UPROPERTY(BlueprintReadOnly)
     bool _isSeatingMatchReserve;
     

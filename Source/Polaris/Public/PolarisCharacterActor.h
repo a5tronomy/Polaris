@@ -99,6 +99,7 @@
 #include "SqueezeBoneAssetSetStructArray.h"
 #include "Templates/SubclassOf.h"
 #include "WeaponBoneName.h"
+#include "BlendShapeParam.h"
 #include "PolarisCharacterActor.generated.h"
 
 class ALevelSequenceActor;
@@ -544,7 +545,7 @@ public:
     TArray<TWeakObjectPtr<ALevelSequenceActor>> MuscleAnimPartCmnLevelSequenceActors;
     
     UPROPERTY(BlueprintReadWrite, EditAnywhere)
-    TArray<FName> BlendShapeNames;
+    TArray<FBlendShapeParam> BlendShapeNames;
     
     UPROPERTY(BlueprintReadWrite)
     bool IsCustomizeMode;

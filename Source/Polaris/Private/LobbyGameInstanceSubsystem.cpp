@@ -46,9 +46,8 @@ ULobbyGameInstanceSubsystem::ULobbyGameInstanceSubsystem() {
     this->_treasureEvent = NULL;
     this->_buddyNpc = NULL;
     this->LastEnteredPasscode = 0;
-    this->_isMatchmakingStarted = false;
-    this->_isMatchmakingPaused = false;
-    this->_canAutoResumeMatchmaking = false;
+    this->_matchmakingState = NULL;
+    this->_matchmakingReturnAction = NULL;
     this->isReturnBuddyMenu = false;
     this->is_wait_comment_board_response = false;
     this->is_deploying_comment_board = false;

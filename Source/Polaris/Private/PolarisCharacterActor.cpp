@@ -40,7 +40,17 @@ APolarisCharacterActor::APolarisCharacterActor(const FObjectInitializer& ObjectI
     this->CapsuleComponent = (UCapsuleComponent*)RootComponent;
     this->CapsuleComponent2 = CreateDefaultSubobject<UCapsuleComponent>(TEXT("CapsuleComponent2"));
     this->CameraCheck = CreateDefaultSubobject<UCapsuleComponent>(TEXT("CameraCheck"));
-    this->AdditionalCapsuleComponentArray.AddDefaulted(4);
+    this->AdditionalCapsuleComponentArray.Reset(4);
+    for (int32 Index = 0; Index < 4; ++Index)
+    {
+        UCapsuleComponent* Capsule = CreateDefaultSubobject<UCapsuleComponent>(*FString::Format(TEXT("AdditionalCapsuleComponent_{0}"), { Index }));
+        Capsule->InitCapsuleSize(100.0f, 100.0f);
+        Capsule->CanCharacterStepUpOn = ECB_No;
+        Capsule->bLightAttachmentsAsGroup = true;
+        Capsule->SetCollisionObjectType(ECC_GameTraceChannel2);
+        Capsule->SetRelativeRotation(FRotator(90.0, 0.0, 0.0));
+        this->AdditionalCapsuleComponentArray.Add(Capsule);
+    }
     this->BoundsRadius = 75.00f;
     this->BoundsHalfHeight = 150.00f;
     this->MasterMesh = CreateDefaultSubobject<UPolarisMasterSkeletalMeshComponent>(TEXT("MasterMesh"));

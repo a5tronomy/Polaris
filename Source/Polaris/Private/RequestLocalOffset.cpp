@@ -5,5 +5,6 @@ FRequestLocalOffset::FRequestLocalOffset() {
     this->bone_id = EDramaTrackBoneIdNotMotHead::core;
     this->player_index = 0;
     this->effect_id = 0;
+    this->is_new_func = false;
 }
 

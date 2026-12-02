@@ -60,6 +60,9 @@ public:
     
     UFUNCTION(BlueprintCallable)
     APolarisDramaActor* GetCurrentDramaActor();
-    
+
+    UFUNCTION(BlueprintCallable)
+    void SetNearClippingPlane(float val);
+
 };
 

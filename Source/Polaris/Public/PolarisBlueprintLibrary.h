@@ -429,6 +429,15 @@ public:
     
     UFUNCTION(BlueprintPure)
     static bool ActivatePhotoCamera();
-    
+
+    UFUNCTION(BlueprintPure)
+    static float GetCharaLightIntensityScale();
+
+    UFUNCTION(BlueprintCallable)
+    static void ApplyEffectBrightness();
+
+    UFUNCTION(BlueprintPure)
+    static int32 GetCancelCheck(int32 player_id);
+
 };
 

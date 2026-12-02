@@ -3,6 +3,7 @@
 #include "CharacterMIDParameter.generated.h"
 
 class UCurveFloat;
+class UMaterialInterface;
 
 USTRUCT(BlueprintType)
 struct POLARIS_API FCharacterMIDParameter {
@@ -16,6 +17,9 @@ public:
     
     UPROPERTY(BlueprintReadWrite, EditAnywhere)
     TMap<FName, UCurveFloat*> ElseMaterialCurveMap;
+
+    UPROPERTY(BlueprintReadOnly, EditAnywhere)
+    UMaterialInterface* ExtraMaterial;
     
     FCharacterMIDParameter();
 };

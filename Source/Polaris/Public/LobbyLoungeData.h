@@ -1,5 +1,7 @@
 #pragma once
 #include "CoreMinimal.h"
+#include "LobbyEventPointData.h"
+#include "LobbyOptionData.h"
 #include "LobbyLoungeData.generated.h"
 
 USTRUCT(BlueprintType)
@@ -44,7 +46,10 @@ public:
     
     UPROPERTY(BlueprintReadOnly)
     int32 _teaching;
-    
+
+    UPROPERTY(BlueprintReadOnly)
+    int32 _lobbyEventRecordNum;
+
     UPROPERTY(BlueprintReadOnly)
     FString _lobbyIndex;
     
@@ -64,7 +69,7 @@ public:
     int32 _lobbyMachine;
     
     UPROPERTY(BlueprintReadOnly)
-    TArray<FString> _lobbyOption;
+    TArray<FLobbyOptionData> _lobbyOption;
     
     UPROPERTY(BlueprintReadOnly)
     int32 _lobbyRules;
@@ -74,7 +79,10 @@ public:
     
     UPROPERTY(BlueprintReadOnly)
     int32 _remainingTime;
-    
+
+    UPROPERTY(BlueprintReadOnly)
+    FLobbyEventPointData _eventPointData;
+
     POLARIS_API FLobbyLoungeData();
 };
 

@@ -7,6 +7,8 @@ ALobbyEnemy::ALobbyEnemy(const FObjectInitializer& ObjectInitializer) : Super(Ob
     this->_isFollow = false;
     this->_rank = -1;
     this->_platform012 = 0;
+    this->SpawnCosmosId = 0;
+    this->IsJoinLobby = false;
     this->LobbyFootstepComponent = CreateDefaultSubobject<ULobbyFootstepComponent>(TEXT("FootstepComponent"));
     this->_currentMilliSeconds = -1;
     this->_playingEmoteMilliSeconds = -1;

@@ -8,6 +8,7 @@
 class AActor;
 class ABlackPenAvatarViewerController;
 class ULevelSequence;
+class ULevelStreamingDynamic;
 class UTexture2D;
 
 UCLASS()
@@ -17,7 +18,13 @@ public:
 protected:
     UPROPERTY(BlueprintReadWrite)
     UTexture2D* BGTexture;
-    
+
+    UPROPERTY(BlueprintReadWrite)
+    ULevelStreamingDynamic* CharaLightLevel;
+
+    UPROPERTY(BlueprintReadWrite)
+    ULevelStreamingDynamic* AvatarLightLevel;
+
 public:
     ABlackPenProfCustViewerController(const FObjectInitializer& ObjectInitializer);
 

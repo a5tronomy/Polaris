@@ -2,6 +2,7 @@
 #include "CoreMinimal.h"
 #include "GameFramework/Actor.h"
 #include "ELobbyPlayerStatus.h"
+#include "LobbyAvatarData_Struct.h"
 #include "LobbyCoordinate.h"
 #include "LobbyLoungeEnemy.h"
 #include "LobbyOtherState.h"
@@ -29,7 +30,20 @@ protected:
     
     UPROPERTY(BlueprintReadOnly)
     int32 _platform012;
-    
+
+private:
+    UPROPERTY(BlueprintReadOnly, EditAnywhere, meta=(AllowPrivateAccess=true, ExposeOnSpawn=true))
+    int64 SpawnCosmosId;
+
+    UPROPERTY(BlueprintReadOnly, EditAnywhere, meta=(AllowPrivateAccess=true, ExposeOnSpawn=true))
+    FLobbyAvatarData_Struct SpawnCustomize;
+
+    UPROPERTY(BlueprintReadOnly, EditAnywhere, meta=(AllowPrivateAccess=true, ExposeOnSpawn=true))
+    FName UserId;
+
+    UPROPERTY(BlueprintReadOnly, EditAnywhere, meta=(AllowPrivateAccess=true, ExposeOnSpawn=true))
+    bool IsJoinLobby;
+
 public:
     UPROPERTY(BlueprintReadOnly, Instanced, VisibleAnywhere)
     ULobbyFootstepComponent* LobbyFootstepComponent;

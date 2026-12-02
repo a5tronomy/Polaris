@@ -63,7 +63,10 @@ public:
     
     UPROPERTY(AdvancedDisplay, BlueprintReadWrite)
     bool LatestFocusOut;
-    
+
+    UPROPERTY(AdvancedDisplay, BlueprintReadWrite)
+    int32 LatestTitleNo;
+
     UPolarisMenuEventSubsystem();
 
     UFUNCTION(BlueprintPure)

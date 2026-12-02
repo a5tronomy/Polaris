@@ -2,7 +2,7 @@
 
 ULobbyNetworkSelect::ULobbyNetworkSelect() {
     this->_selectedLobbyPlatform = 0;
-    this->_eLoungeList = NULL;
+    this->_searchEventLobbiesResults = NULL;
     this->_bestLoungePlatform = 0;
     this->_currentLoungeNameVersion = 0;
 }
