@@ -104,5 +104,46 @@ public:
     
     APolarisWindDirectionalSource(const FObjectInitializer& ObjectInitializer);
 
+    virtual void BeginPlay() override;
+    virtual void Tick(float DeltaSeconds) override;
+    virtual void OnConstruction(const FTransform& Transform) override;
+#if WITH_EDITOR
+    virtual void PostEditChangeProperty(FPropertyChangedEvent& PropertyChangedEvent) override;
+#endif
+
+private:
+    void CopyFromWindSourceAsset(bool bApplyActorRotation);
+
+    struct FPolarisWindRandomSlot
+    {
+        FRandomStream Stream;
+        int32 BaseSeed = 0;
+        int32 SeedOffset = 0;
+        int32 Unused = 0;
+    };
+    enum ERandomSlot { DirZTarget_, DirZInterval_, DirZDuration_, DirYTarget_, DirYInterval_, StrengthInterval_,
+        StrengthTarget_, DirYDuration_, StrengthDuration_, SpeedInterval_, SpeedTarget_, SpeedDuration_, NumRandomSlots };
+
+    float SpeedTimer = 0.f;
+    float StrengthTimer = 0.f;
+    float DirZTimer = 0.f;
+    float DirYTimer = 0.f;
+    float DirZStart = 0.f;
+    float DirZTarget = 0.f;
+    float DirYStart = 0.f;
+    float DirYTarget = 0.f;
+    float SpeedStart = 0.f;
+    float SpeedTarget = 0.f;
+    float DirZDuration = 0.f;
+    float DirYDuration = 0.f;
+    float SpeedDuration = 0.f;
+    float StrengthStart = 0.f;
+    float StrengthTarget = 0.f;
+    float StrengthDuration = 0.f;
+    float DirZInterval = 1.f;
+    float DirYInterval = 1.f;
+    float SpeedInterval = 1.f;
+    float StrengthInterval = 1.f;
+    FPolarisWindRandomSlot RandomSlots[NumRandomSlots];
 };
 
