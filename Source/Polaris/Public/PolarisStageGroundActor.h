@@ -188,6 +188,8 @@ public:
     
     APolarisStageGroundActor(const FObjectInitializer& ObjectInitializer);
 
+    virtual void OnConstruction(const FTransform& Transform) override;
+
     UFUNCTION(BlueprintCallable)
     void UpdateStageSequenceVisibility(int32 StageSequenceId, bool is_hidden, bool is_update_gimmick);
     
