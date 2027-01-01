@@ -1,5 +1,6 @@
 #pragma once
 #include "CoreMinimal.h"
+#include "RHIDefinitions.h"
 #include "Engine/EngineTypes.h"
 #include "Engine/GameViewportClient.h"
 #include "PolarisGameViewportClient.generated.h"
@@ -21,5 +22,13 @@ private:
 public:
     UPolarisGameViewportClient();
 
+    virtual void FinalizeViews(FSceneViewFamily* ViewFamily, const TMap<ULocalPlayer*, FSceneView*>& PlayerViewMap) override;
+    virtual void DetachViewportClient() override;
+
+    void AddCaptureViewport(UTextureRenderTarget2D* RenderTarget, ESceneCaptureSource Source);
+    void RemoveCaptureViewport(UTextureRenderTarget2D* RenderTarget);
+
+    void AddShowOnlyComponent(UPrimitiveComponent* Component);
+    void ClearShowOnlyComponents();
 };
 

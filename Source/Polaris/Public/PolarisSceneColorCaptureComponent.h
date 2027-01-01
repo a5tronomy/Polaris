@@ -31,5 +31,10 @@ public:
     UFUNCTION(BlueprintCallable)
     void BeginCapture();
     
+    virtual void BeginPlay() override;
+    virtual void EndPlay(const EEndPlayReason::Type EndPlayReason) override;
+
+private:
+    uint8 bIsCapturing : 1;
 };
 
